@@ -1,0 +1,22 @@
+export const SERVICE_SUGGESTIONS: Array<{ name: string; icon: string }> = [
+  { name: 'Netflix', icon: 'film' },
+  { name: 'Spotify', icon: 'music' },
+  { name: 'YouTube Premium', icon: 'youtube' },
+  { name: 'Apple Music', icon: 'music' },
+  { name: 'iCloud', icon: 'cloud' },
+  { name: 'Google One', icon: 'cloud' },
+  { name: 'Amazon Prime', icon: 'shopping-bag' },
+  { name: 'HBO Max', icon: 'tv' },
+  { name: 'Disney+', icon: 'tv' },
+  { name: 'Adobe Creative Cloud', icon: 'image' },
+  { name: 'GitHub', icon: 'github' },
+  { name: 'Notion', icon: 'layout' },
+  { name: 'Setapp', icon: 'grid' },
+  { name: 'Dropbox', icon: 'box' },
+  { name: 'OneDrive', icon: 'cloud' },
+  { name: 'Evernote', icon: 'book' },
+  { name: 'Headspace', icon: 'sun' },
+  { name: 'Calm', icon: 'moon' },
+  { name: 'Duolingo', icon: 'book-open' },
+  { name: 'Coursera', icon: 'book' }
+];
