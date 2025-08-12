@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Subscriptions",
+    "slug": "subscription-tracker",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "subs",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "permissions": ["NOTIFICATIONS"]
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#3B82F6"
+        }
+      ]
+    ]
+  }
+}
